@@ -1,0 +1,4 @@
+PySide6
+python-chess
+huggingface-hub
+zstandard

@@ -1,0 +1,21 @@
+# created by setup / downloads
+.venv/
+models/
+.cache/
+__pycache__/
+# engines and nets (download them yourself)
+*.exe
+*.dll
+*.pb
+*.pb.gz
+rodent/
+# personal data
+stockfish_path.txt
+lc0_path.txt
+rodent_path.txt
+review_settings.json
+tama_training.json
+tama_training.tmp
+puzzles_imported.json
+coach/
+maia3.log
